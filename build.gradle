@@ -15,6 +15,15 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
+dependencies {
+    testImplementation 'org.testng:testng:7.5.1'
+}
+
+test {
+    useTestNG()
+}
+
+
 test {
     useJUnitPlatform()
 }
